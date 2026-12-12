@@ -1,46 +1,36 @@
 package main
 
-import (
-	"fmt"
-	"os"
-	"strconv"
-	"LearnGO/loan"
+import "fmt"
 
-
-
-
-
-)
-
-func main() {
-	for _, arg := range os.Args[1:]{
-		days,err := strconv.Atoi(arg)
-
-		if err != nil{
-			fmt.Println("Uncorrect: ", arg)
-			continue
-			
-
-		}
-		fmt.Println(days,loan.Fine(days))
-	}
-
-
-
-}
-
-
-
-
-
-
-
-
+//func main() {
+//	for _, arg := range os.Args[1:]{
+//		days,err := strconv.Atoi(arg)
+//
+//		if err != nil{
+//			fmt.Println("Uncorrect: ", arg)
+//			continue
+//
+//
+//		}
+//		fmt.Println(days,loan.Fine(days))
+//	}
+//
+//
+//
+//}
+//
+//
+//
+//
+//
+//
+//
+//
 
 // // func main() {
 
 // // 	var age int8
-// // 	var name string 
+// // 	var name string
 // // 	fmt.Print("Name: ")
 // // 	fmt.Scan(&name)
 // // 	fmt.Println("Hello "+ name)

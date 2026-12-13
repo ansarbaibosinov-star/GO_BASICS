@@ -1,5 +1,18 @@
 package main
 
+import (
+	"bufio"
+	"os"
+
+	"LearnGO/library"
+)
+
+func main() {
+	scanner := bufio.NewScanner(os.Stdin)
+
+	library.RunMenu(scanner)
+}
+
 //func main() {
 //	for _, arg := range os.Args[1:]{
 //		days,err := strconv.Atoi(arg)

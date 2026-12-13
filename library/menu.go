@@ -10,7 +10,7 @@ func RunMenu(scanner *bufio.Scanner) {
 	lib := NewLibrary()
 
 	for {
-		fmt.Println("\n===== LIBRARY =====")
+		fmt.Println("\nLIBRARY ")
 		fmt.Println("1. Add book")
 		fmt.Println("2. Borrow book")
 		fmt.Println("3. Return book")

@@ -6,7 +6,6 @@ import (
 	"strings"
 )
 
-// RunMenu starts the library menu.
 func RunMenu(scanner *bufio.Scanner) {
 	lib := NewLibrary()
 
@@ -22,17 +21,15 @@ func RunMenu(scanner *bufio.Scanner) {
 		if !scanner.Scan() {
 			return
 		}
-
 		choice := strings.TrimSpace(scanner.Text())
-
 		switch choice {
 		case "1":
 			fmt.Print("Enter book ID: ")
 			if !scanner.Scan() {
 				return
 			}
-			id := strings.TrimSpace(scanner.Text())
 
+			id := strings.TrimSpace(scanner.Text())
 			fmt.Print("Enter book title: ")
 			if !scanner.Scan() {
 				return
@@ -44,7 +41,6 @@ func RunMenu(scanner *bufio.Scanner) {
 				return
 			}
 			author := strings.TrimSpace(scanner.Text())
-
 			book := Book{
 				ID:         id,
 				Title:      title,
@@ -65,11 +61,8 @@ func RunMenu(scanner *bufio.Scanner) {
 			if !scanner.Scan() {
 				return
 			}
-
 			id := strings.TrimSpace(scanner.Text())
-
 			err := lib.BorrowBook(id)
-
 			if err != nil {
 				fmt.Println("Error:", err)
 			} else {
@@ -81,11 +74,8 @@ func RunMenu(scanner *bufio.Scanner) {
 			if !scanner.Scan() {
 				return
 			}
-
 			id := strings.TrimSpace(scanner.Text())
-
 			err := lib.ReturnBook(id)
-
 			if err != nil {
 				fmt.Println("Error:", err)
 			} else {
@@ -108,6 +98,7 @@ func RunMenu(scanner *bufio.Scanner) {
 						book.Author,
 					)
 				}
+
 			}
 
 		case "0":

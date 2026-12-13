@@ -1,7 +1,5 @@
 package main
 
-import "fmt"
-
 //func main() {
 //	for _, arg := range os.Args[1:]{
 //		days,err := strconv.Atoi(arg)

@@ -12,7 +12,7 @@ func main() {
 	scanner := bufio.NewScanner(os.Stdin)
 
 	library.RunMenu(scanner)
-	shapes.RunDemo()
+	shapes.RunShapes()
 }
 
 //func main() {

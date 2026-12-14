@@ -75,7 +75,7 @@ func (t Triangle) Perimeter() float64 {
 
 }
 
-func RunDemo() {
+func RunShapes() {
 
 	shapes := []Shape{
 		Rectangle{Width: 5, Height: 3},

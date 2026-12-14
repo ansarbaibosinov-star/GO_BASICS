@@ -1,6 +1,7 @@
 package main
 
 import (
+	"LearnGO/shapes"
 	"bufio"
 	"os"
 
@@ -11,6 +12,7 @@ func main() {
 	scanner := bufio.NewScanner(os.Stdin)
 
 	library.RunMenu(scanner)
+	shapes.RunDemo()
 }
 
 //func main() {

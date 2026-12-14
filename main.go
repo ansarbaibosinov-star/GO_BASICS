@@ -1,6 +1,7 @@
 package main
 
 import (
+	"LearnGO/company"
 	"LearnGO/shapes"
 	"bufio"
 	"os"
@@ -13,6 +14,7 @@ func main() {
 
 	library.RunMenu(scanner)
 	shapes.RunShapes()
+	company.RunMenu(scanner)
 }
 
 //func main() {

@@ -11,11 +11,11 @@ func RunMenu(scanner *bufio.Scanner) {
 
 	for {
 		fmt.Println("\nLIBRARY ")
-		fmt.Println("1. Add book")
-		fmt.Println("2. Borrow book")
-		fmt.Println("3. Return book")
-		fmt.Println("4. List available books")
-		fmt.Println("0. Back to main menu")
+		fmt.Println("1.Add book")
+		fmt.Println("2.Borrow book")
+		fmt.Println("3.Return book")
+		fmt.Println("4.List available books")
+		fmt.Println("0.Back to main menu")
 		fmt.Print("Choose: ")
 
 		if !scanner.Scan() {

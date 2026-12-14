@@ -59,7 +59,6 @@ func (t Triangle) Area() float64 {
 
 	}
 
-	// Check triangle inequality
 	if t.A+t.B <= t.C || t.A+t.C <= t.B || t.B+t.C <= t.A {
 		return 0
 
@@ -86,9 +85,11 @@ func RunShapes() {
 	}
 
 	for _, shape := range shapes {
+		fmt.Println("")
 		fmt.Printf("Shape: %T\n", shape)
 		fmt.Printf("Area: %.2f\n", shape.Area())
 		fmt.Printf("Perimeter: %.2f\n", shape.Perimeter())
+		fmt.Println("")
 
 	}
 }

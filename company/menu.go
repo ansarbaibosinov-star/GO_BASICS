@@ -12,10 +12,10 @@ func RunMenu(scanner *bufio.Scanner) {
 
 	for {
 		fmt.Println("\nCOMPANY MENU")
-		fmt.Println("1. Add Full-time Employee")
-		fmt.Println("2. Add Part-time Employee")
-		fmt.Println("3. List Employees")
-		fmt.Println("0. Back")
+		fmt.Println("1.Add Full-time Employee")
+		fmt.Println("2.Add Part-time Employee")
+		fmt.Println("3.List Employees")
+		fmt.Println("0.Back")
 		fmt.Print("Choose: ")
 
 		if !scanner.Scan() {
@@ -26,6 +26,7 @@ func RunMenu(scanner *bufio.Scanner) {
 
 		switch choice {
 		case "1":
+
 			addFullTimeEmployee(scanner, company)
 		case "2":
 			addPartTimeEmployee(scanner, company)

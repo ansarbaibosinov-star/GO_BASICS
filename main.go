@@ -1,19 +1,17 @@
 package main
 
 import (
-	"LearnGO/company"
-	"LearnGO/shapes"
+	"LearnGO/bank"
 	"bufio"
 	"os"
-
-	"LearnGO/library"
 )
 
 func main() {
 	scanner := bufio.NewScanner(os.Stdin)
-	library.RunMenu(scanner)
-	shapes.RunShapes()
-	company.RunMenu(scanner)
+	//library.RunMenu(scanner)
+	//shapes.RunShapes()
+	//company.RunMenu(scanner)
+	bank.RunMenu(scanner)
 }
 
 //func main() {

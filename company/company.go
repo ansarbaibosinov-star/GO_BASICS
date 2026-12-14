@@ -86,7 +86,6 @@ func getEmployeeID(employee Employee) uint64 {
 		return 0
 	}
 }
-
 func (c *Company) ListEmployees() {
 	if len(c.employees) == 0 {
 		fmt.Println("No employees found.")

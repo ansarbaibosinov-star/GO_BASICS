@@ -2,16 +2,53 @@ package main
 
 import (
 	"LearnGO/bank"
+	"LearnGO/company"
+	"LearnGO/library"
+	"LearnGO/shapes"
 	"bufio"
+	"fmt"
 	"os"
+	"strings"
 )
 
 func main() {
 	scanner := bufio.NewScanner(os.Stdin)
+	menu := []string{"1.Library", "2.Shapes", "3.Company", "4.Bank", "0.Exit"}
+	for {
+		for i := 0; i < len(menu); i++ {
+			fmt.Println(menu[i])
+		}
+		fmt.Print("Choice: ")
+		if !scanner.Scan() {
+			return
+		}
+		choice := strings.TrimSpace(scanner.Text())
+
+		switch choice {
+		case "1":
+			library.RunMenu(scanner)
+		case "2":
+			shapes.RunShapes()
+		case "3":
+			company.RunMenu(scanner)
+
+		case "4":
+			bank.RunMenu(scanner)
+
+		case "0":
+			fmt.Println("Goodbye!")
+			return
+		default:
+			fmt.Println("Invalid choice. Try again.")
+
+		}
+
+	}
+
 	//library.RunMenu(scanner)
 	//shapes.RunShapes()
 	//company.RunMenu(scanner)
-	bank.RunMenu(scanner)
+	//bank.RunMenu(scanner)
 }
 
 //func main() {

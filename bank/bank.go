@@ -86,7 +86,7 @@ func (a *BankAccount) ListTransactions() {
 			"%s | Amount: %.2f | Time: %s\n",
 			transaction.Type,
 			transaction.Amount,
-			transaction.Timestamp.Format("2026-12-15 15:04:05"),
+			transaction.Timestamp.Format("2006-01-02 15:04:05"),
 		)
 	}
 }

@@ -6,10 +6,10 @@ import (
 )
 
 type BankAccount struct {
-	AccountID    uint64
-	Owner        string
-	Balance      float64
-	Transactions []Transaction
+	AccountNumber uint64
+	HolderName    string
+	Balance       float64
+	Transactions  []Transaction
 }
 
 type Transaction struct {
@@ -28,10 +28,10 @@ func NewBankAccount(id uint64, owner string) (*BankAccount, error) {
 	}
 
 	return &BankAccount{
-		AccountID:    id,
-		Owner:        owner,
-		Balance:      0,
-		Transactions: []Transaction{},
+		AccountNumber: id,
+		HolderName:    owner,
+		Balance:       0,
+		Transactions:  []Transaction{},
 	}, nil
 }
 
